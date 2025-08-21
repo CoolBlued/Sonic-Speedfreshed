@@ -37,9 +37,6 @@
 ---
 
 
-
----
-
 ## About
 
 Sonic Speedfreshed is **not affiliated with SEGA**. It’s designed for fans of classic 2D Sonic, with gameplay tuned for experienced players.  
